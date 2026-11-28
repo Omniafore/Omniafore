@@ -18,7 +18,7 @@
 </p>
 
 <p>
-  <em>The last stop for all your design and development needs.</em>
+  <em>One studio for all your design and development needs.</em>
 </p>
 
 </div>
